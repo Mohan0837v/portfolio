@@ -1,0 +1,66 @@
+					### RESUME ###
+----------------------------------------------------------------------------------------------------------------------
+MOHAN V
+----------------------------------------------------------------------------------------------------------------------
+mohanv.work@gmail.com | +91 6369769852 | Villupuram
+LinkedIn: linkedin.com/in/mohan0v | GitHub: github.com/Mohan0837v
+----------------------------------------------------------------------------------------------------------------------
+SUMMARY
+Final-year CSE student with hands-on experience in IAM, API integration, and backend workflows at a product
+startup. Built production SSO systems using Authentik, OAuth2, and SAML, and integrated 10+ enterprise tools
+into a centralized identity platform. Developed domain registration and DNS automation using APIs. Comfortable
+across security, DevOps, and backend systems in a Linux environment, with a focus on DevSecOps and open source.
+----------------------------------------------------------------------------------------------------------------------
+WORK EXPERIENCE
+Security & IAM Intern | Sagasoft (Product-Based IT Company)
+Villupuram
+July 2025 – Present
+1. Configured SSO integrations for 10+ enterprise tools (Zoho, Razorpay, Shopify, Atlassian, GitLab, BambooHR,
+Odoo, Miro) using Authentik, OAuth2, and SAML; created internal configuration guides
+2. Designed custom Authentik authentication flows, including a TOTP rotation flow for MFA device management
+3. Integrated Authentik REST APIs for login event tracking and session monitoring; collaborated with backend
+and UI teams for dashboard delivery
+4. Built a multi-TLD domain search system with availability checks, pricing-based TLD recommendations (.io, .net,
+.org), and keyword suggestions via ResellerClub API
+5. Researched and tested ResellerClub APIs for domain registration (customer creation, contact IDs, DNS setup,
+nameservers); documented and handed off to dev team
+6. Designed DNS configurations for email hosting, including MX, SPF, DKIM, and DMARC records
+7. Planned end-to-end workflows and wrote pseudocode bridging UI, backend, and third-party APIs
+8. Worked daily in a Linux environment using CLI tools, system configuration, and maintained internal docs in Affine
+----------------------------------------------------------------------------------------------------------------------
+SKILLS
+Programming & Scripting: Python (intermediate), Bash/Shell, HTML/CSS, SQL (basic)
+Tools & Platforms: Authentik, Docker, Git/GitHub, GitHub Actions, Postman, Bruno, VS Code, Affine
+IAM & Security: SSO (OAuth2, SAML, OIDC), Authentik REST API, API Security, IAM, OWASP Top 10
+DevOps & Infrastructure: CI/CD pipelines, Containerization, DNS management, Email infrastructure (MX/SPF/
+DKIM/DMARC), Linux (daily), System configuration
+Cybersecurity: CTF, Reverse Engineering, Wireshark, Nmap, OSINT
+Other: Technical documentation, API testing, System design (pseudocode and workflow planning)
+----------------------------------------------------------------------------------------------------------------------
+PROJECTS
+AIOS – AI-Powered Linux Operating System
+Aug 2025 – Present
+Built a custom Ubuntu-based OS using Cubic, modifying GRUB bootloader, login screen, and system defaults
+for a tailored experience
+Integrated Ollama (local LLM) via shell scripts, enabling natural language system control with elevated execution
+Configured voice input, GNOME extensions, and UI enhancements for an AI-native desktop environment
+Packaged and exported the system as a bootable ISO, fully functional and self-contained
+----------------------------------------------------------------------------------------------------------------------
+EDUCATION
+Bachelor of Engineering (B.E.) in Computer Science and Engineering
+Expected Graduation: Jun 2026
+Sri Rangapoopathi College of Engineering, Villupuram, Tamil Nadu
+----------------------------------------------------------------------------------------------------------------------
+CERTIFICATIONS & ACHIEVEMENTS
+Cleared Round 1 of TCS HackQuest 2025 — selected for Round 2 (national-level cybersecurity competition)
+Completed Tata Cybersecurity Analyst Job Simulation — Forage
+Recognized as ISC2 Candidate — pursuing professional security certification path
+Google Cloud Data Analytics Certificate — Google
+TryHackMe — 245 days of active learning, Advent of Cyber 2024 certificate
+Contributed to open-source projects via Hacktoberfest 2024 and Wikipedia
+Completed DevOps training training at VGLUG and Cybersecurity training at NoviTech R&D
+----------------------------------------------------------------------------------------------------------------------
+VOLUNTEERING
+Volunteered with VGLUG and GetMyEbook; contributed to open-source and Software Freedom Day
+Contributed to Wikipedia via editing and translation, improving accuracy and readability
+----------------------------------------------------------------------------------------------------------------------

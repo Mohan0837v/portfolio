@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohan V | DevSecOps & IAM Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Mohan V, a DevSecOps, Identity & Access Management (IAM), and Linux systems specialist. Check out my projects, skills, and interactive terminal.">
+    <meta name="keywords" content="Mohan V, DevSecOps, IAM, Authentik, Cybersecurity, Linux, Portfolio, Resume, Sagasoft, Web Developer">
+    <meta name="author" content="Mohan V">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohan V | DevSecOps & IAM Engineer Portfolio">
+    <meta property="og:description" content="Portfolio of Mohan V, specializing in DevSecOps, IAM (Authentik, OAuth2, SAML), and Linux systems.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Elements -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="text-accent">&lt;</span>MOHAN V<span class="text-accent">.</span>DEV<span class="text-accent">&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <a href="Mohan_V_Resume.pdf" download="Mohan_V_Resume.pdf" class="btn btn-outline nav-btn">
+                <span>Resume.pdf</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#certifications" class="mobile-link">Certifications</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="Mohan_V_Resume.pdf" download="Mohan_V_Resume.pdf" class="btn btn-outline" style="margin-top: 1.5rem; width: 100%; text-align: center; justify-content: center;">
+                <span>Resume.pdf</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="container hero-grid">
+                <div class="hero-info">
+                    <div class="badge-accent">
+                        <span class="pulse-dot"></span>
+                        Available for Work & Freelancing
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-glowing">Mohan V</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I specialize in <span class="typewriter-text" data-words='["DevSecOps", "Identity & Access Management (IAM)", "Linux Administration", "API Security"]'></span>
+                    </h2>
+                    <p class="hero-desc">
+                        Final-year Computer Science student with hands-on experience in building secure, scalable backend and deployment workflows. Focused on containerization, CI/CD, Identity Platforms (Authentik, SAML, OAuth2), and open-source systems.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Get In Touch</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>Explore Projects</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Terminal Simulator -->
+                <div class="hero-terminal glass-card" id="terminal-card">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="terminal-title">mohan@devsecops-node:~</div>
+                        <div class="terminal-action-btn" id="terminal-maximize">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        </div>
+                    </div>
+                    <div class="terminal-body" id="terminal-output">
+                        <div class="terminal-line">Type <span class="text-accent">help</span> to view available commands.</div>
+                        <div class="terminal-line">Current session active: <span class="text-success">AUTHORIZED</span></div>
+                        <div class="terminal-line"><br></div>
+                    </div>
+                    <div class="terminal-input-container">
+                        <span class="terminal-prompt">guest@mohan-v:~$</span>
+                        <input type="text" id="terminal-input" autocomplete="off" autofocus placeholder="Type a command...">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-img-container">
+                        <div class="about-img-frame">
+                            <img src="mohan.jpg" alt="Mohan V" class="about-img">
+                            <div class="about-img-border"></div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <h3 class="about-subtitle">DevSecOps Specialist & Linux Enthusiast</h3>
+                        <p class="about-text">
+                            I am a final-year B.E. Computer Science and Engineering student at Sri Rangapoopathi College of Engineering. My core focus lies at the intersection of security, operations, and development. I love building secure automated pipelines, implementing centralized identity solutions, and playing in a Linux CLI environment.
+                        </p>
+                        <p class="about-text">
+                            I recently completed a security internship at <strong>Sagasoft</strong>, where I integrated SSO systems for 10+ enterprise tools, designed custom Multi-Factor Authentication (MFA) flows, and automated DNS registrations. I believe in software freedom, contribute to Wikipedia, and actively participate in local GNU/Linux user groups (VGLUG).
+                        </p>
+                        
+                        <div class="about-details-grid">
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Villupuram, Tamil Nadu, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email</span>
+                                <span class="detail-val"><a href="mailto:mohanv.work@gmail.com" class="text-link">mohanv.work@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Education</span>
+                                <span class="detail-val">B.E. CSE (Graduating May 2026)</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Interests</span>
+                                <span class="detail-val">Identity Platforms, DevOps, Linux OS, CTFs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Timeline -->
+        <section id="experience" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Sagasoft Internship -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-core"></div>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-meta">
+                                <div class="timeline-role-org">
+                                    <h3 class="timeline-title">Security & IAM Intern</h3>
+                                    <span class="timeline-org">Sagasoft (Product-Based IT Company)</span>
+                                </div>
+                                <span class="timeline-date">July 2025 – Present</span>
+                            </div>
+                            <span class="timeline-location">Villupuram, Tamil Nadu</span>
+                            <ul class="timeline-bullets">
+                                <li>Configured Single Sign-On (SSO) integrations for <strong>10+ enterprise tools</strong> (including Zoho, Razorpay, Shopify, Atlassian, GitLab, BambooHR, Odoo, Miro) using Authentik, OAuth2, and SAML protocol, writing comprehensive internal configuration guides.</li>
+                                <li>Designed customized <strong>Authentik authentication flows</strong>, including a dynamic TOTP rotation flow for secure multi-factor authentication (MFA) device management.</li>
+                                <li>Integrated Authentik REST APIs for real-time login event tracking and active session monitoring, collaborating with frontend teams for dashboard integrations.</li>
+                                <li>Developed end-to-end multi-TLD domain search workflow utilizing ResellerClub API with real-time availability checks, DNS mapping, and pricing recommendations.</li>
+                                <li>Designed advanced DNS configurations for custom email hosting setups including strict <strong>MX, SPF, DKIM, and DMARC</strong> policy records to prevent spoofing and improve deliverability.</li>
+                                <li>Maintained robust internal documentation in Affine and operated daily inside CLI-centric Linux setups.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Key Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- AIOS Project -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-placeholder">
+                            <div class="project-glitch-text">AIOS</div>
+                            <div class="project-category-tag">Linux Custom OS</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">AIOS — AI-Powered Linux OS</h3>
+                            <span class="project-date">Aug 2025 – Present</span>
+                            <p class="project-description">
+                                A custom-tailored Ubuntu-based operating system compiled using Cubic. Features a modified GRUB bootloader, custom display manager, integrated local LLMs (Ollama) via native Shell scripts, and voice commands.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Linux</span>
+                                <span class="tag">Ollama (LLM)</span>
+                                <span class="tag">Bash Scripting</span>
+                                <span class="tag">Cubic</span>
+                                <span class="tag">GNOME Dev</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Mohan0837v" target="_blank" rel="noopener noreferrer" class="btn-text">
+                                    <span>View on GitHub</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Domain Register automation -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-placeholder">
+                            <div class="project-glitch-text">DNS.API</div>
+                            <div class="project-category-tag">Automation Tool</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">Domain Register & DNS Setup Automator</h3>
+                            <span class="project-date">2025</span>
+                            <p class="project-description">
+                                Designed a full middleware workflow engine that automates multi-TLD domain search, customer creation, domain registration, and nameserver assignments using ResellerClub's API.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">API Integration</span>
+                                <span class="tag">DNS Infrastructure</span>
+                                <span class="tag">System Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Mohan0837v" target="_blank" rel="noopener noreferrer" class="btn-text">
+                                    <span>View Workflow</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Dashboard -->
+        <section id="skills" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Skills Filters -->
+                <div class="skills-filters">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="security">Security & IAM</button>
+                    <button class="filter-btn" data-filter="devops">DevOps & Infra</button>
+                    <button class="filter-btn" data-filter="programming">Programming & Scripting</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- IAM & Security (Category 1) -->
+                    <div class="skill-category-card glass-card" data-category="security">
+                        <div class="skill-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            <h3>IAM & Security</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">Authentik SSO</div>
+                            <div class="skill-badge">OAuth2 / OIDC</div>
+                            <div class="skill-badge">SAML 2.0</div>
+                            <div class="skill-badge">Multi-Factor Auth (MFA)</div>
+                            <div class="skill-badge">API Authorization</div>
+                            <div class="skill-badge">OWASP Top 10</div>
+                            <div class="skill-badge">Role-Based Access (RBAC)</div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps & Infrastructure (Category 2) -->
+                    <div class="skill-category-card glass-card" data-category="devops">
+                        <div class="skill-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                            <h3>DevOps & Infrastructure</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">Docker Containers</div>
+                            <div class="skill-badge">Git & GitHub</div>
+                            <div class="skill-badge">GitHub Actions CI/CD</div>
+                            <div class="skill-badge">Linux System Config</div>
+                            <div class="skill-badge">DNS Records Management</div>
+                            <div class="skill-badge">Email Protocols (SPF, DKIM, DMARC)</div>
+                            <div class="skill-badge">Bash/Shell Automation</div>
+                        </div>
+                    </div>
+
+                    <!-- Programming & Scripting (Category 3) -->
+                    <div class="skill-category-card glass-card" data-category="programming">
+                        <div class="skill-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+                            <h3>Programming & Scripting</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">Python (Intermediate)</div>
+                            <div class="skill-badge">Bash Scripting</div>
+                            <div class="skill-badge">HTML5 & CSS3</div>
+                            <div class="skill-badge">SQL (MySQL/PostgreSQL)</div>
+                            <div class="skill-badge">RESTful APIs</div>
+                            <div class="skill-badge">Markdown / Technical Writing</div>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity (Category 4) -->
+                    <div class="skill-category-card glass-card" data-category="security">
+                        <div class="skill-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><polygon points="12 2 2 7 12 22 22 7 12 2 2"/></svg>
+                            <h3>Cybersecurity</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">TryHackMe (Active Learn)</div>
+                            <div class="skill-badge">Nmap Network Scan</div>
+                            <div class="skill-badge">Wireshark Analysis</div>
+                            <div class="skill-badge">OSINT Techniques</div>
+                            <div class="skill-badge">CTF Challenges</div>
+                            <div class="skill-badge">Reverse Engineering (Basic)</div>
+                            <div class="skill-badge">ISC2 Candidate Path</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="certifications" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications & Achievements</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- TCS HackQuest -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3>TCS HackQuest 2025</h3>
+                            <p class="cert-authority">Tata Consultancy Services</p>
+                            <p class="cert-desc">Cleared Round 1 of the national-level cybersecurity competition, selected for Round 2.</p>
+                        </div>
+                    </div>
+
+                    <!-- ISC2 Candidate -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3>ISC² Candidate</h3>
+                            <p class="cert-authority">ISC² Security Organization</p>
+                            <p class="cert-desc">Recognized Candidate, pursuing professional cybersecurity certification pathway.</p>
+                        </div>
+                    </div>
+
+                    <!-- TryHackMe -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3>TryHackMe Streak & Certs</h3>
+                            <p class="cert-authority">TryHackMe</p>
+                            <p class="cert-desc">245+ days of active learning streak. Completed Advent of Cyber 2024 certificate.</p>
+                        </div>
+                    </div>
+
+                    <!-- Google Cloud -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Google Cloud Data Analytics</h3>
+                            <p class="cert-authority">Google Certifications</p>
+                            <p class="cert-desc">Professional certificate documenting core data processing, pipelines, and analytics techniques.</p>
+                        </div>
+                    </div>
+
+                    <!-- Open Source contributions -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v12"/><path d="M8 10h8"/></svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Open Source & Volunteering</h3>
+                            <p class="cert-authority">Hacktoberfest, VGLUG, Wikipedia</p>
+                            <p class="cert-desc">Contributed translation/edits to Wikipedia. Active open-source helper for VGLUG & Software Freedom Day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-border">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Form Card -->
+                    <div class="contact-card glass-card">
+                        <h3 class="contact-subtitle">Send a Message</h3>
+                        <!-- Formspree action can be filled in later by the user -->
+                        <form id="contact-form" action="https://formspree.io/f/placeholder" method="POST" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" required placeholder="Freelance Project / Job Opportunity">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact details -->
+                    <div class="contact-details-panel">
+                        <div class="contact-panel-card glass-card">
+                            <h3 class="contact-subtitle">Connection Information</h3>
+                            <p class="panel-desc">Feel free to reach out directly. I'm always open to discussing DevSecOps opportunities, cloud migrations, security audits, and general Linux infrastructure optimization.</p>
+                            
+                            <div class="panel-details">
+                                <a href="mailto:mohanv.work@gmail.com" class="panel-detail-item">
+                                    <div class="icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="detail-name">Email</span>
+                                        <span class="detail-value">mohanv.work@gmail.com</span>
+                                    </div>
+                                </a>
+
+                                <a href="tel:+916369769852" class="panel-detail-item">
+                                    <div class="icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="detail-name">Phone</span>
+                                        <span class="detail-value">+91 6369769852</span>
+                                    </div>
+                                </a>
+
+                                <div class="panel-detail-item">
+                                    <div class="icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="detail-name">Location</span>
+                                        <span class="detail-value">Villupuram, Tamil Nadu, India</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="panel-socials">
+                                <a href="https://linkedin.com/in/mohan0v" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="LinkedIn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                                </a>
+                                <a href="https://github.com/Mohan0837v" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; <span id="footer-year">2026</span> Mohan V. Built with absolute security & high responsiveness.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
